@@ -1,0 +1,4 @@
+name,trainable_params,train_minutes,peak_memory_gb,dev_accuracy
+lora_r8,5411328,6.302,7.166,0.736667
+lora_r16,10822656,3.806,7.251,0.74
+qlora_r16,10822656,10.89,5.723,0.73
